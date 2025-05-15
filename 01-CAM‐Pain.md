@@ -9,6 +9,12 @@ Project: [nihr.ac.uk/CAM-Pain](https://www.nihr.ac.uk/addressing-child-and-adole
 2. [MSK codes FINAL frequencies n=1746.txt](https://github.com/user-attachments/files/20224374/MSK.codes.FINAL.frequencies.n.1746.txt)
    --> categorised by body site. Restricted to codes with frequency >=10 in CPRD Aurum. Used to define study population.
 
+Read me file: 
+* [MSK code development READ ME.docx](https://github.com/user-attachments/files/20224756/MSK.code.development.READ.ME.docx)
+
+
+***
+
 ## Objective 2 - Describe management of children/young people presenting with musculoskeletal pain in primary care, including diagnoses, prescriptions, referrals, x-rays.
 
 **Codelists:**
@@ -20,6 +26,13 @@ Project: [nihr.ac.uk/CAM-Pain](https://www.nihr.ac.uk/addressing-child-and-adole
    --> list of codes for potential secondary care referral destinations for musculoskeletal pain.
 4. [imaging n=1205 2 Nov 2022 FINAL.xlsx](https://github.com/user-attachments/files/20224394/imaging.n.1205.2.Nov.2022.FINAL.xlsx)
    --> list of codes for potential imaging requests / reports for musculoskeletal pain.
+
+Read me files:
+* [READ ME analgesics.docx](https://github.com/user-attachments/files/20224762/READ.ME.analgesics.docx)
+* [Referrals and Imaging READ ME.docx](https://github.com/user-attachments/files/20224769/Referrals.and.Imaging.READ.ME.docx)
+
+
+***
 
 ### Objective 3 - Determine overall prognosis, and identify prognostic factors for persistent and recurrent musculoskeletal pain in children/adolescents in primary care.
 Prognostic factors were defined as the presence of a code in the 24 months prior to index consultation for musculoskeletal pain.
